@@ -9,7 +9,7 @@ IgcDataGrid の行の高さは、`row-height` 属性で指定できます。
 ## ポイント
 
 - [index.html](index.html): `igc-data-grid` 要素に `row-height="20"` を指定しています。
-- [src/DataGridOverview.ts](src/DataGridOverview.ts): IgcDataGrid に表示するデータと列を準備しています。
+- [src/DataGridOverview.ts](src/DataGridOverview.ts): IgcDataGrid に表示するデータを準備しています。
 
 ## 実行方法
 
