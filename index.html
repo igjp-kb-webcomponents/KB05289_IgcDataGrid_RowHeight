@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <title>kb5278-app1</title>
+    <meta charset="UTF-8" />
+
+    <link rel="shortcut icon" href="https://static.infragistics.com/xplatform/images/browsers/wc.png" >
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kanit&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium Web" />
+    <link rel="stylesheet" href="/src/index.css" type="text/css" />
+
+  </head>
+
+  <body>
+    <div id="root">
+      <div class="igContainer">
+        <igc-data-grid
+          id="grid"
+          width="100%"
+          auto-generate-columns="false"
+          row-height="20">
+          <igc-numeric-column field="ProductId" header-text="製品ID"></igc-numeric-column>
+          <igc-text-column field="ProductName" header-text="製品名"></igc-text-column>
+          <igc-numeric-column field="StockedAmount" header-text="在庫数"></igc-numeric-column>
+        </igc-data-grid>
+      </div>
+    </div>
+
+    <script src="src/index.ts"></script>
+
+  </body>
+</html>
